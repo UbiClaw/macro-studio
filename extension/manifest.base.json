@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "Macro Studio",
+  "version": "1.4.0",
+  "description": "Chrome에서 클릭과 입력을 기록하고, 코딩 에이전트와 만든 매크로를 쓰던 사이트에서 실행하세요.",
+  "minimum_chrome_version": "135",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "sidePanel",
+    "userScripts",
+    "alarms"
+  ],
+  "optional_permissions": [
+    "webNavigation"
+  ],
+  "optional_host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_icon": {
+      "16": "assets/icon-16.png",
+      "32": "assets/icon-32.png"
+    },
+    "default_title": "Macro Studio 열기",
+    "default_popup": "ui/popup.html"
+  },
+  "side_panel": {
+    "default_path": "ui/panel.html"
+  },
+  "icons": {
+    "16": "assets/icon-16.png",
+    "32": "assets/icon-32.png",
+    "48": "assets/icon-48.png",
+    "128": "assets/icon-128.png"
+  }
+}
